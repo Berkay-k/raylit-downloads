@@ -9,8 +9,7 @@ This repository only holds the installable files. Get them from the website or f
 - **Windows 10 and 11:** `Raylit-Setup.exe`. Open it and click **Install**. No administrator password is needed.
   If Windows says it protected your PC, choose **More info → Run anyway**.
 - **Mac (macOS 12 or later):** `Raylit-Mac.zip`. Unzip it and move Raylit to Applications.
-  The first time, if the Mac will not open it, go to **System Settings → Privacy & Security → Open Anyway**.
 - **Android phones, tablets and TVs:** `Raylit-Android.apk`. Allow installing apps from this source when asked.
-- **iPhone and iPad (iOS 15 or later):** through TestFlight, see https://raylit.app
+- **iPhone and iPad:** from the App Store, see https://raylit.app
 
 Questions: support@raylit.app
